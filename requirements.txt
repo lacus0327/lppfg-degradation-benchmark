@@ -1,0 +1,10 @@
+# Coordination experiments (parts A, B, B2, C) and analysis: numpy + matplotlib only.
+numpy>=1.24
+matplotlib>=3.5
+# Perception calibration (perception/calibrate_degradation.py): optional, needs ultralytics stack.
+ultralytics>=8.0
+opencv-python>=4.5
+PyYAML>=6.0
+torch>=2.0
+pillow>=9.0
+numpy>=1.24

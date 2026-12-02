@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite both the paper and this repository."
+authors:
+  - family-names: Li
+    given-names: Qian
+    orcid: https://orcid.org/0000-0002-6084-1712
+  - family-names: Yue
+    given-names: Chunlong
+    orcid: https://orcid.org/0009-0009-1272-7294
+  - family-names: Zhang
+    given-names: Junyi
+  - family-names: Zhou
+    given-names: Kaikai
+  - family-names: Peng
+    given-names: Bo
+title: "LP-PFG Perception-Degradation Benchmark: data and code for a controlled benchmark study of perception degradation in potential-game coordination of heterogeneous air-ground robots"
+year: 2026
+license: CC-BY-4.0
+repository-code: "https://github.com/【您的GitHub用户名】/lppfg-degradation-benchmark"
+keywords:
+  - perception degradation
+  - potential game
+  - multi-robot coordination
+  - air-ground robots
+  - agricultural robotics
+  - benchmark
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Li
+      given-names: Qian
+    - family-names: Yue
+      given-names: Chunlong
+    - family-names: Zhang
+      given-names: Junyi
+    - family-names: Zhou
+      given-names: Kaikai
+    - family-names: Peng
+      given-names: Bo
+  title: "Perception Degradation and Equilibrium Bias in Potential-Game-Based Coordination of Heterogeneous Air-Ground Robots: A Controlled Benchmark Study"
+  journal: "Applied Sciences (submitted, under review)"
+  year: 2026

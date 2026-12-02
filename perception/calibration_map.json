@@ -1,0 +1,244 @@
+{
+  "model": "improved",
+  "data": "E:\\教务处\\77\\agricultural auxiliary farming\\raw_cwfid",
+  "imgsz": 416,
+  "conf": 0.25,
+  "split": "test",
+  "degrees": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "q_det": 0.5,
+  "note": "map.combined feeds run_all.py (sim.set_combined_map): miss_rate -> q_miss, false_alarm -> lam_ph",
+  "map": {
+    "_clean": {
+      "iou": 0.34034547014059235,
+      "miss_rate": 0.8082921047206761,
+      "loose_miss_rate": 0.31289596646739504,
+      "false_alarm": 0.06071428571428571,
+      "split": "test",
+      "model": "improved",
+      "note": "absolute rates of the recognition model on clean test images"
+    },
+    "20": {
+      "operators": {
+        "brightness": {
+          "param": 0.32281154615839064,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.8682564086499455,
+          "loose_miss_rate": 0.5241825363741259,
+          "false_alarm": 0.014500225792772005
+        },
+        "overexposure": {
+          "param": 1.4299447115842245,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.8371035170124816,
+          "loose_miss_rate": 0.4809665055859897,
+          "false_alarm": 0.06177715774517762
+        },
+        "gamma": {
+          "param": 3.207045618342656,
+          "param_unit": "exponent",
+          "miss_rate": 0.8427274363395123,
+          "loose_miss_rate": 0.505251799022161,
+          "false_alarm": 0.03291978410384034
+        },
+        "contrast": {
+          "param": 0.40841825006992,
+          "param_unit": "contrast gain",
+          "miss_rate": 0.8999265744323598,
+          "loose_miss_rate": 0.5262280365066742,
+          "false_alarm": 0.054720411699412705
+        },
+        "occlusion": {
+          "param": 19.1302740805088,
+          "param_unit": "occluded area (%)",
+          "miss_rate": 0.8813287015126778,
+          "loose_miss_rate": 0.48514723689616646,
+          "false_alarm": 0.08363893550122031
+        }
+      },
+      "n_operators": 5,
+      "max_reachable_loss": {
+        "brightness": 1.0,
+        "overexposure": 0.995,
+        "gamma": 0.442,
+        "contrast": 1.0,
+        "blur": 0.131,
+        "occlusion": 0.483
+      },
+      "strict_miss_rate": 0.8658685275893954,
+      "loose_miss_rate": 0.5043552228770235,
+      "false_alarm": 0.04951130296848459,
+      "combined": {
+        "invisible_fraction": 0.5043552228770235,
+        "q_miss_equivalent": 0.5087869843041701,
+        "false_to_true_ratio": 0.05209036480193193,
+        "lam_ph_equivalent": 0.013022591200482983
+      }
+    },
+    "40": {
+      "operators": {
+        "brightness": {
+          "param": 0.24344484477683026,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.9091139948466102,
+          "loose_miss_rate": 0.7223161430961228,
+          "false_alarm": 0.005024210206627198
+        },
+        "overexposure": {
+          "param": 1.6059389339612289,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.8926103871720813,
+          "loose_miss_rate": 0.6142712752734575,
+          "false_alarm": 0.08901435882733305
+        },
+        "gamma": {
+          "param": 3.861314315297699,
+          "param_unit": "exponent",
+          "miss_rate": 0.8646611503865778,
+          "loose_miss_rate": 0.654785442459402,
+          "false_alarm": 0.03101582757830979
+        },
+        "contrast": {
+          "param": 0.35299274116880763,
+          "param_unit": "contrast gain",
+          "miss_rate": 0.9231530746855973,
+          "loose_miss_rate": 0.6526175531655987,
+          "false_alarm": 0.04311977279598085
+        },
+        "occlusion": {
+          "param": 48.34451507182078,
+          "param_unit": "occluded area (%)",
+          "miss_rate": 0.9385950667512768,
+          "loose_miss_rate": 0.5979441674786236,
+          "false_alarm": 0.06295586344646299
+        }
+      },
+      "n_operators": 5,
+      "max_reachable_loss": {
+        "brightness": 1.0,
+        "overexposure": 0.995,
+        "gamma": 0.442,
+        "contrast": 1.0,
+        "blur": 0.131,
+        "occlusion": 0.483
+      },
+      "strict_miss_rate": 0.9056267347684287,
+      "loose_miss_rate": 0.6483869162946408,
+      "false_alarm": 0.04622600657094278,
+      "combined": {
+        "invisible_fraction": 0.6483869162946408,
+        "q_miss_equivalent": 0.9220176187157599,
+        "false_to_true_ratio": 0.04846641540806609,
+        "lam_ph_equivalent": 0.013022591200482983
+      }
+    },
+    "60": {
+      "operators": {
+        "brightness": {
+          "param": 0.20229656318455352,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.9394093298977401,
+          "loose_miss_rate": 0.8148774287307485,
+          "false_alarm": 0.0033494734710847996
+        },
+        "overexposure": {
+          "param": 1.781933156338233,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.9481172573316808,
+          "loose_miss_rate": 0.747576044960925,
+          "false_alarm": 0.11625155990948843
+        },
+        "contrast": {
+          "param": 0.30480197477024634,
+          "param_unit": "contrast gain",
+          "miss_rate": 0.9466601329463673,
+          "loose_miss_rate": 0.7768915381835336,
+          "false_alarm": 0.030370892796361466
+        }
+      },
+      "n_operators": 3,
+      "max_reachable_loss": {
+        "brightness": 1.0,
+        "overexposure": 0.995,
+        "gamma": 0.442,
+        "contrast": 1.0,
+        "blur": 0.131,
+        "occlusion": 0.483
+      },
+      "strict_miss_rate": 0.9447289067252628,
+      "loose_miss_rate": 0.7797816706250691,
+      "false_alarm": 0.049990642058978234,
+      "combined": {
+        "invisible_fraction": 0.7797816706250691,
+        "q_miss_equivalent": 0.95,
+        "false_to_true_ratio": 0.05262121013978658,
+        "lam_ph_equivalent": 0.013155302534946645
+      }
+    },
+    "80": {
+      "operators": {
+        "brightness": {
+          "param": 0.16114828159227673,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.9697046649488701,
+          "loose_miss_rate": 0.9074387143653743,
+          "false_alarm": 0.0016747367355423987
+        },
+        "overexposure": {
+          "param": 2.217488022413158,
+          "param_unit": "brightness gain",
+          "miss_rate": 0.9859512514102985,
+          "loose_miss_rate": 0.8401378212711637,
+          "false_alarm": 0.44486499103672383
+        },
+        "contrast": {
+          "param": 0.25661120837168505,
+          "param_unit": "contrast gain",
+          "miss_rate": 0.9701671912071375,
+          "loose_miss_rate": 0.9011655232014686,
+          "false_alarm": 0.017622012796742074
+        }
+      },
+      "n_operators": 3,
+      "max_reachable_loss": {
+        "brightness": 1.0,
+        "overexposure": 0.995,
+        "gamma": 0.442,
+        "contrast": 1.0,
+        "blur": 0.131,
+        "occlusion": 0.483
+      },
+      "strict_miss_rate": 0.9752743691887688,
+      "loose_miss_rate": 0.8829140196126688,
+      "false_alarm": 0.15472058018966944,
+      "combined": {
+        "invisible_fraction": 0.8,
+        "q_miss_equivalent": 0.95,
+        "false_to_true_ratio": 0.1830407514527997,
+        "lam_ph_equivalent": 0.04576018786319992
+      }
+    },
+    "combined": {
+      "20": {
+        "miss_rate": 0.5087869843041701,
+        "false_alarm": 0.013022591200482983
+      },
+      "40": {
+        "miss_rate": 0.9220176187157599,
+        "false_alarm": 0.013022591200482983
+      },
+      "60": {
+        "miss_rate": 0.95,
+        "false_alarm": 0.013155302534946645
+      },
+      "80": {
+        "miss_rate": 0.95,
+        "false_alarm": 0.04576018786319992
+      }
+    }
+  }
+}
