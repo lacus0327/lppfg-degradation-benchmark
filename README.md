@@ -1,5 +1,7 @@
 # LP-PFG Perception-Degradation Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24745467.svg)](https://doi.org/10.5281/zenodo.24745467)
+
 Data and code for the paper:
 
 > **Perception Degradation and Equilibrium Bias in Potential-Game-Based Coordination of Heterogeneous Air–Ground Robots: A Controlled Benchmark Study**
@@ -106,6 +108,8 @@ this repository. Contact the corresponding author for the weights.
   observation layer is inert (80/80 episode statistics identical).
 
 ## License and citation
+
+Archived at Zenodo: https://doi.org/10.5281/zenodo.24745467 (concept DOI).
 
 Data and text are released under [CC BY 4.0](LICENSE). The code in `coop/` and
 `perception/` may be reused under MIT terms.
