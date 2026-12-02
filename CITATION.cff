@@ -16,7 +16,7 @@ authors:
 title: "LP-PFG Perception-Degradation Benchmark: data and code for a controlled benchmark study of perception degradation in potential-game coordination of heterogeneous air-ground robots"
 year: 2026
 license: CC-BY-4.0
-repository-code: "https://github.com/【您的GitHub用户名】/lppfg-degradation-benchmark"
+repository-code: "https://github.com/lacus0327/lppfg-degradation-benchmark"
 keywords:
   - perception degradation
   - potential game
