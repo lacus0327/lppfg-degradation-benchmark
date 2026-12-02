@@ -1,0 +1,46 @@
+{
+  "title": "LP-PFG Perception-Degradation Benchmark: data and code for a controlled benchmark study of perception degradation in potential-game coordination of heterogeneous air-ground robots",
+  "description": "Data and code for the paper 'Perception Degradation and Equilibrium Bias in Potential-Game-Based Coordination of Heterogeneous Air-Ground Robots: A Controlled Benchmark Study' (submitted to Applied Sciences, under review).<br><br>A controlled benchmark that measures how five types of perception degradation (position error, observation latency, heading-estimation error, missed detection, false detection) propagate into LP-PFG, a potential-game coordination rule for heterogeneous air-ground agricultural robot teams. The degradation rates are calibrated on the measured degradation curves of the authors' own field crop/weed segmentation model. The framework under test is used unmodified. Contains 8,580 simulated episodes with 30 paired seeds per condition (20 for the 50-robot setting), the perception calibration curves and parameter mapping, a pure-NumPy analysis pipeline, 300-dpi result figures, and an independent spot-check script.",
+  "creators": [
+    {
+      "name": "Li, Qian",
+      "affiliation": "School of Energy and Intelligent Engineering, Henan University of Animal Husbandry and Economy",
+      "orcid": "0000-0002-6084-1712"
+    },
+    {
+      "name": "Yue, Chunlong",
+      "affiliation": "School of Energy and Intelligent Engineering, Henan University of Animal Husbandry and Economy",
+      "orcid": "0009-0009-1272-7294"
+    },
+    {
+      "name": "Zhang, Junyi",
+      "affiliation": "School of Energy and Intelligent Engineering, Henan University of Animal Husbandry and Economy"
+    },
+    {
+      "name": "Zhou, Kaikai",
+      "affiliation": "School of Energy and Intelligent Engineering, Henan University of Animal Husbandry and Economy"
+    },
+    {
+      "name": "Peng, Bo",
+      "affiliation": "School of Energy and Intelligent Engineering, Henan University of Animal Husbandry and Economy"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "upload_type": "software",
+  "keywords": [
+    "perception degradation",
+    "potential game",
+    "multi-robot coordination",
+    "heterogeneous air-ground robots",
+    "agricultural robotics",
+    "benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/lacus0327/lppfg-degradation-benchmark",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Funded by the Natural Science Foundation of Henan Province (262300422542) and the Science and Technology Research Project of Henan Province (252102110374)."
+}
